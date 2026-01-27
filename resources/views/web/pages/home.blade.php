@@ -1,6 +1,6 @@
 @extends('web.layouts.app')
 
-@section('title', 'Welcome - ' . config('app.name'))
+@section('title', 'SaberSrijon - ' . config('app.name'))
 
 @section('content')
     <!-- Hero Section Begin -->
